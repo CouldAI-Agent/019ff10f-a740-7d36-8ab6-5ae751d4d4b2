@@ -9,6 +9,11 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.8
   supabase_flutter: ^2.9.1
+  shared_preferences: ^2.2.3
+  local_auth: ^2.3.0
+  mobile_scanner: ^5.2.1
+  nfc_manager: ^3.4.0
+  uuid: ^4.4.0
 
 dev_dependencies:
   flutter_test:
